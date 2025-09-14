@@ -1,0 +1,11 @@
+
+
+# Ignore environment files
+cartoonizer-backend/.env
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
