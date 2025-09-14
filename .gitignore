@@ -1,4 +1,7 @@
 
+# Ignore environment files
+*.env
+
 
 # Ignore environment files
 cartoonizer-backend/.env
